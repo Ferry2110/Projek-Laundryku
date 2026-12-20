@@ -1,0 +1,95 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+h2, h3 { margin-bottom: 12px; }
+a { color: #2563eb; }
+
+.container { max-width: 900px; margin: 0 auto; padding: 16px; }
+
+.topbar { background: #1e3a8a; color: white; }
+.topbar-isi {
+  max-width: 900px; margin: 0 auto; padding: 10px 16px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+}
+.topbar nav { display: flex; flex-wrap: wrap; gap: 4px; flex: 1; }
+.topbar nav a { color: #dbeafe; text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+.topbar nav a.active { background: rgba(255, 255, 255, 0.2); color: white; }
+
+.kartu {
+  background: white; border-radius: 8px; padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); margin-bottom: 16px;
+}
+.kartu p { margin: 6px 0; }
+
+.tombol {
+  display: inline-block; padding: 10px 16px; border: none; border-radius: 6px;
+  background: #2563eb; color: white; font-size: 16px; cursor: pointer; text-decoration: none;
+}
+.tombol:disabled { opacity: 0.5; cursor: not-allowed; }
+.tombol-kecil { padding: 6px 12px; font-size: 14px; }
+.tombol-wa { background: #16a34a; }
+.tombol-bahaya { background: #dc2626; }
+.tombol-abu { background: #6b7280; }
+
+label { display: block; font-size: 14px; margin: 8px 0 4px; color: #374151; }
+input, select, textarea {
+  width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px;
+  font-size: 16px; margin-bottom: 12px; font-family: inherit;
+}
+input[type='checkbox'] { width: auto; margin: 0 8px 0 0; }
+.centang { display: flex; align-items: center; font-size: 16px; margin-bottom: 12px; }
+
+.tabel-bungkus { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; text-align: left; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+
+.badge { padding: 2px 8px; border-radius: 12px; font-size: 13px; background: #e5e7eb; }
+.badge-antre { background: #fef3c7; }
+.badge-proses { background: #dbeafe; }
+.badge-selesai { background: #dcfce7; }
+.badge-dibatalkan { background: #fee2e2; }
+.badge-belum_diambil { background: #fef3c7; }
+.badge-sudah_diambil { background: #dcfce7; }
+.badge-tidak_diambil { background: #fee2e2; }
+.badge-terlambat { background: #fee2e2; color: #b91c1c; }
+
+.grid-ringkasan { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 4px; }
+.kartu-angka { text-align: center; margin-bottom: 0; }
+.angka { font-size: 32px; font-weight: bold; }
+
+.baris {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 8px; padding: 8px 0; border-bottom: 1px solid #e5e7eb;
+}
+.aksi { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.redup { color: #6b7280; font-size: 14px; }
+.galat { color: #b91c1c; }
+.sukses { color: #15803d; }
+.filter { display: grid; grid-template-columns: 1fr; gap: 8px; }
+
+.item-baris { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px dashed #d1d5db; }
+.item-baris input { margin-bottom: 0; }
+
+.saran { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; margin-bottom: 12px; }
+.saran-item { display: block; width: 100%; text-align: left; background: white; border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; margin-top: 6px; font-size: 15px; cursor: pointer; }
+
+.langkah { display: flex; justify-content: space-between; gap: 8px; }
+.langkah-item { flex: 1; text-align: center; color: #9ca3af; }
+.langkah-item.aktif { color: #1d4ed8; font-weight: 600; }
+.bulat { width: 36px; height: 36px; margin: 0 auto 6px; border-radius: 50%; background: #e5e7eb; display: flex; align-items: center; justify-content: center; }
+.langkah-item.aktif .bulat { background: #2563eb; color: white; }
+.pengumuman { background: #dcfce7; padding: 10px; border-radius: 6px; margin-top: 12px; }
+
+summary { cursor: pointer; }
+
+@media (min-width: 768px) {
+  .grid-ringkasan { grid-template-columns: repeat(5, 1fr); }
+  .filter { grid-template-columns: 2fr 1fr; }
+  .item-baris { grid-template-columns: 2fr 1fr 1fr 2fr auto; }
+}
